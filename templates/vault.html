@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>LocalVault</title>
+        <link rel="stylesheet" href="/static/styles.css" />
+    </head>
+    <body class="wrap">
+        <header class="row">
+            <h1>Vault</h1>
+            <form method="POST" action="/lock">
+                <button class="ghost" type="submit">Lock</button>
+            </form>
+        </header>
+
+        <div class="row">
+            <input id="search" placeholder="Search title, username, url, tags..." />
+            <button class id="addBtn">Add</button>
+        </div>
+
+        <div class="grid">
+            <div class="card list" id="list"></div>
+            <div class="card" id="details">
+                <h2>Pick an entry</h2>
+                <p class="muted">Passwords are only shown in the detail view.</p>
+            </div>
+        </div>
+
+        <script src="/static/vault.js"></script>
+    </body>
+</html>
